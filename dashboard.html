@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Panel de bienestar y seguimiento de actividades de FitLife.">
+
+    <title>Mi bienestar | FitLife</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body class="pagina-dashboard">
+
+    <a href="#contenido" class="skip-link">
+        Saltar al contenido principal
+    </a>
+
+    <header class="encabezado">
+        <nav class="navegacion" aria-label="Navegación principal">
+
+            <a href="index.html" class="logo">
+                Fit<span>Life.</span>
+            </a>
+<button type="button" class="boton-tema" id="cambiarTema"
+        aria-label="Activar modo oscuro" aria-pressed="false">
+    Modo oscuro
+</button>
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="dashboard.html" aria-current="page">Mi progreso</a></li>
+            </ul>
+
+            <a href="login.html" class="boton-acceso">
+                Cerrar sesión
+            </a>
+
+        </nav>
+    </header>
+
+    <main id="contenido" class="dashboard-contenido">
+
+        <section class="bienvenida-dashboard">
+            <p class="etiqueta">TU ESPACIO PERSONAL</p>
+
+            <h1>¡Hola! Bienvenido a tu bienestar</h1>
+
+            <p>
+                Cada pequeño esfuerzo cuenta.
+                Revisa tus actividades y continúa avanzando.
+            </p>
+        </section>
+
+        <section class="resumen" aria-labelledby="titulo-resumen">
+
+            <h2 id="titulo-resumen">Resumen de hoy</h2>
+
+            <div class="estadisticas">
+
+                <article class="estadistica">
+                    <span aria-hidden="true">👟</span>
+                    <h3>Pasos</h3>
+                    <p class="numero">6.500</p>
+                    <p>de 10.000 pasos</p>
+                </article>
+
+                <article class="estadistica">
+                    <span aria-hidden="true">🔥</span>
+                    <h3>Calorías</h3>
+                    <p class="numero">320</p>
+                    <p>calorías registradas</p>
+                </article>
+
+                <article class="estadistica">
+                    <span aria-hidden="true">💧</span>
+                    <h3>Hidratación</h3>
+                    <p class="numero" id="cantidadAgua">1.000 ml</p>
+                    <p>de 2.000 ml diarios</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="progreso" aria-labelledby="titulo-progreso">
+
+            <h2 id="titulo-progreso">Mis objetivos diarios</h2>
+
+            <div class="objetivo">
+
+                <div class="objetivo-texto">
+                    <h3>Actividad física</h3>
+                    <span>65%</span>
+                </div>
+
+                <div
+                    class="barra-progreso"
+                    role="progressbar"
+                    aria-label="Progreso de actividad física"
+                    aria-valuenow="65"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                >
+                    <div class="barra-actividad"></div>
+                </div>
+
+            </div>
+
+            <div class="objetivo">
+
+                <div class="objetivo-texto">
+                    <h3>Hidratación</h3>
+                    <span id="porcentajeAgua">50%</span>
+                </div>
+
+                <div
+                    class="barra-progreso"
+                    id="barraAgua"
+                    role="progressbar"
+                    aria-label="Progreso de hidratación"
+                    aria-valuenow="50"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                >
+                    <div class="barra-hidratacion" id="rellenoAgua"></div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="registro" aria-labelledby="titulo-registro">
+
+            <h2 id="titulo-registro">Registrar consumo de agua</h2>
+
+            <p>
+                Mantente hidratado durante el día.
+                Puedes agregar un vaso de agua de 250 ml.
+            </p>
+
+            <button type="button" id="agregarAgua" class="boton-principal">
+                + Agregar 250 ml
+            </button>
+
+            <p id="mensajeAgua" role="status" aria-live="polite"></p>
+
+        </section>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <p>&copy; 2026 FitLife. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>

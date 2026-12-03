@@ -1,0 +1,735 @@
+
+/* =====================================
+   FITLIFE - ESTILOS GENERALES
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --verde: #16865b;
+    --verde-oscuro: #116b49;
+    --verde-claro: #e8f5ee;
+    --blanco: #ffffff;
+    --fondo: #f7faf8;
+    --texto: #24352d;
+    --texto-secundario: #596b61;
+    --borde: #dce8e0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+/* =====================================
+   NAVEGACIÓN
+===================================== */
+
+.encabezado {
+    background-color: var(--blanco);
+    border-bottom: 1px solid var(--borde);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navegacion {
+    max-width: 1200px;
+    min-height: 75px;
+    margin: auto;
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    color: var(--texto);
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--verde);
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: var(--texto);
+    font-weight: 600;
+}
+
+.menu a:hover {
+    color: var(--verde);
+}
+
+.boton-acceso {
+    background-color: var(--verde);
+    color: var(--blanco);
+    padding: 11px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.boton-acceso:hover {
+    background-color: var(--verde-oscuro);
+}
+
+/* =====================================
+   ACCESIBILIDAD Y TECLADO
+===================================== */
+
+a:focus-visible {
+    outline: 3px solid #b45309;
+    outline-offset: 4px;
+}
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 10px;
+    background-color: var(--verde-oscuro);
+    color: var(--blanco);
+    padding: 12px;
+    z-index: 200;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+/* =====================================
+   PORTADA PRINCIPAL
+===================================== */
+
+.portada {
+    max-width: 1200px;
+    margin: auto;
+    padding: 90px 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.etiqueta {
+    color: var(--verde);
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.portada h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.portada h1 span {
+    color: var(--verde);
+}
+
+.descripcion {
+    color: var(--texto-secundario);
+    font-size: 18px;
+    margin-bottom: 30px;
+    max-width: 500px;
+}
+
+.boton-principal {
+    display: inline-block;
+    background-color: var(--verde);
+    color: var(--blanco);
+    padding: 15px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.boton-principal:hover {
+    background-color: var(--verde-oscuro);
+}
+
+.portada-imagen img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+/* =====================================
+   BENEFICIOS
+===================================== */
+
+.beneficios {
+    background-color: var(--verde-claro);
+    padding: 75px 25px;
+    text-align: center;
+}
+
+.beneficios h2,
+.nosotros h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.subtitulo {
+    color: var(--texto-secundario);
+    margin-bottom: 40px;
+}
+
+.tarjetas {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.tarjeta {
+    background-color: var(--blanco);
+    padding: 35px 25px;
+    border-radius: 12px;
+    border: 1px solid var(--borde);
+    text-align: left;
+}
+
+.tarjeta h3 {
+    color: var(--verde-oscuro);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.tarjeta p {
+    color: var(--texto-secundario);
+}
+
+/* =====================================
+   SECCIÓN NOSOTROS
+===================================== */
+
+.nosotros {
+    max-width: 850px;
+    margin: auto;
+    padding: 75px 25px;
+    text-align: center;
+}
+
+.nosotros p {
+    color: var(--texto-secundario);
+    font-size: 17px;
+}
+
+/* =====================================
+   PIE DE PÁGINA
+===================================== */
+
+.pie-pagina {
+    background-color: #173c2c;
+    color: var(--blanco);
+    padding: 25px;
+    text-align: center;
+}
+
+/* =====================================
+   DISEÑO RESPONSIVO
+===================================== */
+
+@media (max-width: 768px) {
+
+    .navegacion {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .menu {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .portada {
+        grid-template-columns: 1fr;
+        padding: 55px 20px;
+        gap: 30px;
+    }
+
+    .portada h1 {
+        font-size: 36px;
+    }
+
+    .portada-imagen img {
+        height: 280px;
+    }
+
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .beneficios h2,
+    .nosotros h2 {
+        font-size: 27px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+/* =====================================
+   FITLIFE - INICIO DE SESIÓN
+===================================== */
+
+.pagina-login {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.contenedor-login {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 55px 20px;
+    background-color: var(--fondo);
+}
+
+.tarjeta-login {
+    width: 100%;
+    max-width: 460px;
+    background-color: var(--blanco);
+    padding: 40px;
+    border-radius: 16px;
+    border: 1px solid var(--borde);
+    box-shadow: 0 8px 30px rgba(20, 70, 45, 0.08);
+}
+
+.login-icono {
+    width: 55px;
+    height: 55px;
+    margin: 0 auto 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--verde-claro);
+    color: var(--verde-oscuro);
+    border-radius: 50%;
+    font-size: 28px;
+}
+
+.tarjeta-login h1 {
+    text-align: center;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.login-descripcion {
+    color: var(--texto-secundario);
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.grupo-campo {
+    margin-bottom: 22px;
+}
+
+.grupo-campo label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.grupo-campo input {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px;
+    border: 1px solid #87978d;
+    border-radius: 8px;
+    font-size: 16px;
+    color: var(--texto);
+    background-color: var(--blanco);
+}
+
+.grupo-campo input:focus-visible {
+    outline: 3px solid var(--verde);
+    outline-offset: 2px;
+}
+
+.campo-contrasena {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.campo-contrasena input {
+    min-width: 0;
+    flex: 1;
+}
+
+.boton-mostrar {
+    min-height: 44px;
+    padding: 8px 10px;
+    border: 1px solid var(--borde);
+    border-radius: 7px;
+    background-color: var(--verde-claro);
+    color: var(--verde-oscuro);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.boton-mostrar:focus-visible,
+.boton-login:focus-visible {
+    outline: 3px solid #b45309;
+    outline-offset: 3px;
+}
+
+.boton-login {
+    width: 100%;
+    min-height: 50px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--verde);
+    color: var(--blanco);
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.boton-login:hover {
+    background-color: var(--verde-oscuro);
+}
+
+.mensaje-error {
+    display: block;
+    color: #a32121;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.mensaje-formulario {
+    margin-top: 15px;
+    text-align: center;
+    color: var(--verde-oscuro);
+    font-weight: bold;
+}
+
+.texto-regreso {
+    margin-top: 25px;
+    text-align: center;
+    color: var(--texto-secundario);
+}
+
+.texto-regreso a {
+    color: var(--verde-oscuro);
+    font-weight: bold;
+}
+
+.texto-regreso a:focus-visible {
+    outline: 3px solid #b45309;
+    outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+    .tarjeta-login {
+        padding: 28px 20px;
+    }
+
+    .tarjeta-login h1 {
+        font-size: 23px;
+    }
+
+    .campo-contrasena {
+        flex-wrap: wrap;
+    }
+}
+
+/* =====================================
+   FITLIFE - DASHBOARD
+===================================== */
+
+.dashboard-contenido {
+    max-width: 1150px;
+    margin: auto;
+    padding: 45px 25px 70px;
+}
+
+.bienvenida-dashboard {
+    background-color: var(--verde-claro);
+    padding: 35px;
+    border-radius: 15px;
+    margin-bottom: 40px;
+}
+
+.bienvenida-dashboard h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.bienvenida-dashboard p {
+    color: var(--texto-secundario);
+}
+
+.resumen,
+.progreso,
+.registro {
+    margin-bottom: 40px;
+}
+
+.resumen h2,
+.progreso h2,
+.registro h2 {
+    font-size: 25px;
+    margin-bottom: 22px;
+}
+
+.estadisticas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.estadistica {
+    background-color: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 13px;
+    padding: 25px;
+    box-shadow: 0 5px 18px rgba(20, 70, 45, 0.05);
+}
+
+.estadistica > span {
+    font-size: 30px;
+}
+
+.estadistica h3 {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.estadistica p {
+    color: var(--texto-secundario);
+}
+
+.estadistica .numero {
+    color: var(--verde-oscuro);
+    font-size: 27px;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.progreso {
+    background-color: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 13px;
+    padding: 30px;
+}
+
+.objetivo {
+    margin-bottom: 25px;
+}
+
+.objetivo-texto {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.objetivo-texto h3 {
+    font-size: 16px;
+}
+
+.objetivo-texto span {
+    color: var(--verde-oscuro);
+    font-weight: bold;
+}
+
+.barra-progreso {
+    width: 100%;
+    height: 13px;
+    background-color: #e0e8e2;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.barra-actividad,
+.barra-hidratacion {
+    height: 100%;
+    border-radius: 20px;
+    background-color: var(--verde);
+}
+
+.barra-actividad {
+    width: 65%;
+}
+
+.barra-hidratacion {
+    width: 50%;
+    transition: width 0.3s ease;
+}
+
+.registro {
+    background-color: var(--blanco);
+    border: 1px solid var(--borde);
+    padding: 30px;
+    border-radius: 13px;
+}
+
+.registro p {
+    color: var(--texto-secundario);
+    margin-bottom: 18px;
+}
+
+.registro button {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#mensajeAgua {
+    margin-top: 15px;
+    font-weight: bold;
+    color: var(--verde-oscuro);
+}
+
+@media (max-width: 768px) {
+
+    .estadisticas {
+        grid-template-columns: 1fr;
+    }
+
+    .bienvenida-dashboard {
+        padding: 25px;
+    }
+
+    .bienvenida-dashboard h1 {
+        font-size: 26px;
+    }
+
+    .dashboard-contenido {
+        padding: 30px 18px;
+    }
+
+    .progreso,
+    .registro {
+        padding: 22px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .barra-hidratacion {
+        transition: none;
+    }
+}
+
+/* =====================================
+   FITLIFE - BOTON DE MODO OSCURO
+===================================== */
+
+.boton-tema {
+    background-color: var(--verde-claro);
+    color: var(--verde-oscuro);
+    border: 1px solid var(--borde);
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.boton-tema:hover {
+    border-color: var(--verde);
+}
+
+.boton-tema:focus-visible {
+    outline: 3px solid #b45309;
+    outline-offset: 3px;
+}
+
+/* =====================================
+   COLORES DEL MODO OSCURO
+===================================== */
+
+html[data-theme="dark"] {
+    --verde: #176b49;
+    --verde-oscuro: #a8e6c0;
+    --verde-claro: #203d2d;
+    --blanco: #17231d;
+    --fondo: #101914;
+    --texto: #edf5ef;
+    --texto-secundario: #c0cec4;
+    --borde: #3b5144;
+}
+
+html[data-theme="dark"] .encabezado {
+    background-color: var(--blanco);
+    border-color: var(--borde);
+}
+
+html[data-theme="dark"] .tarjeta,
+html[data-theme="dark"] .tarjeta-login,
+html[data-theme="dark"] .estadistica,
+html[data-theme="dark"] .progreso,
+html[data-theme="dark"] .registro {
+    background-color: var(--blanco);
+    border-color: var(--borde);
+}
+
+html[data-theme="dark"] .grupo-campo input {
+    background-color: #101914;
+    color: var(--texto);
+    border-color: #87978d;
+}
+
+html[data-theme="dark"] .campo-contrasena input {
+    color: var(--texto);
+}
+
+html[data-theme="dark"] .pie-pagina {
+    background-color: #09120d;
+    color: #ffffff;
+}
+
+html[data-theme="dark"] .menu a {
+    color: var(--texto);
+}
+
+html[data-theme="dark"] .menu a:hover {
+    color: var(--verde-oscuro);
+}
+
+html[data-theme="dark"] .portada h1,
+html[data-theme="dark"] .beneficios h2,
+html[data-theme="dark"] .nosotros h2,
+html[data-theme="dark"] .tarjeta-login h1,
+html[data-theme="dark"] .dashboard-contenido h1,
+html[data-theme="dark"] .dashboard-contenido h2,
+html[data-theme="dark"] .dashboard-contenido h3 {
+    color: var(--texto);
+}
+
+html[data-theme="dark"] .barra-progreso {
+    background-color: #34463a;
+}
